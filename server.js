@@ -1,6 +1,8 @@
 import express from "express";
+import cors from "cors";
 
 const app = express();
+app.use(cors());
 const port = 3000;
 
 const quotes = [
@@ -48,7 +50,7 @@ function randomQuote() {
 
 app.get("/", (req, res) => {
   const quote = randomQuote();
-  res.send(`"${quote.quote}" -${quote.author}`);
+  res.send(quote);
 });
 
 app.post("/", (req, res) => {
