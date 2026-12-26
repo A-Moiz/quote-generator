@@ -8,7 +8,9 @@ async function getQuote() {
   let data;
   try {
     do {
-      const response = await fetch("http://127.0.0.1:3000/");
+      const response = await fetch(
+        "https://umlajoq76eevactsherqq6on.trainees.hosting.cyf.academy",
+      );
       data = await response.json();
     } while (data.quote === currentQuote);
 
