@@ -14,7 +14,7 @@ async function getQuote() {
 
     currentQuote = data.quote;
     quote.textContent = data.quote;
-    author.textContent = data.author;
+    author.textContent = `- ${data.author}`;
   } catch {
     quote.textContent = `Unable to load quote`;
     author.textContent = `Unable to load author`;
